@@ -1,0 +1,11 @@
+* Core
+  * Frequency
+* Media
+* UI
+  * Screen
+  * Input
+    * Keyboard
+    * Mouse
+    * Touch
+* WinRT
+  * Ink
