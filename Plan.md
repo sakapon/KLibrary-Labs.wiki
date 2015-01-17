@@ -1,5 +1,19 @@
 * Core
-  * Frequency
+  * Collections
+    * Collection Manager
+    * History
+  * Mathematics
+    * Frequency
+    * Polynomial
+    * Random
+  * Pipeline
+    * Flow
+  * Reactive
+    * Observable Property
+    * Observable Event
+    * Timer
+  * Security
+    * Cryptography
 * Media
   * Sound
     * WAVE
