@@ -1,11 +1,20 @@
 * Core
   * Frequency
 * Media
+  * Sound
+    * WAVE
+    * MP3
 * UI
-  * Screen
+  * Controls
+    * Circle
+  * Converters
+  * Behaviors
+  * Window
+    * Screen
   * Input
     * Keyboard
     * Mouse
     * Touch
 * WinRT
-  * Ink
+  * Input
+    * Ink
