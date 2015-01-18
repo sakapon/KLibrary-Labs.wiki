@@ -8,6 +8,7 @@
     * Frequency
     * Polynomial
   * Pipeline
+    * Function Helper
     * Flow
   * Reactive
     * Observable Property
@@ -26,7 +27,7 @@
     * WAVE, MP3
 * UI
   * Controls
-    * Circle
+    * Circle Point
     * Toast
   * Converters
   * Behaviors, Triggers, Actions
@@ -34,9 +35,9 @@
   * Window
     * Screen
   * Input
-    * Keyboard
-    * Mouse
-    * Touch
+    * Keyboard Injection
+    * Mouse Injection
+    * Touch Injection
 * WinRT
   * Input
     * Ink
