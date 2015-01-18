@@ -1,4 +1,6 @@
 * Core
+  * Common
+    * Monad
   * Collections
     * Collection Manager
     * History
@@ -10,23 +12,25 @@
   * Reactive
     * Observable Property
     * Observable Event
-    * Timer
   * Security
     * Random
     * Hash
-    * Symmetric encryption
-    * Asymmetric encryption
-    * Hybrid encryption
+    * Symmetric Encryption
+    * Asymmetric Encryption
+    * Hybrid Encryption
+  * Threading
+    * Timer
+    * Data Timer
 * Media
-  * Sound
-    * WAVE
-    * MP3
+  * Sound Player
+    * WAVE, MP3
 * UI
   * Controls
     * Circle
     * Toast
   * Converters
   * Behaviors, Triggers, Actions
+    * Observable Trigger
   * Window
     * Screen
   * Input
