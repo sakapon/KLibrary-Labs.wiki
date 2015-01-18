@@ -5,7 +5,6 @@
   * Mathematics
     * Frequency
     * Polynomial
-    * Random
   * Pipeline
     * Flow
   * Reactive
@@ -13,7 +12,11 @@
     * Observable Event
     * Timer
   * Security
-    * Cryptography
+    * Random
+    * Hash
+    * Symmetric encryption
+    * Asymmetric encryption
+    * Hybrid encryption
 * Media
   * Sound
     * WAVE
