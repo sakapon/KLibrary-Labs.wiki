@@ -4,6 +4,8 @@
   * Collections
     * Collection Manager
     * History
+  * Linq
+    * Enumerable Extension
   * Mathematics
     * Frequency
     * Polynomial
@@ -11,6 +13,7 @@
     * Function Helper
     * Flow
   * Reactive
+    * Observable Extension
     * Observable Property
     * Observable Event
   * Security
