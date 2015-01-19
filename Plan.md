@@ -33,8 +33,10 @@
     * Circle Point
     * Toast
   * Converters
+    * Scale
   * Behaviors, Triggers, Actions
     * Observable Trigger
+    * Fade Action
   * Window
     * Screen
   * Input
