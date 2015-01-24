@@ -16,6 +16,7 @@
     * Observable Extension
     * Observable Property
     * Observable Event
+    * Observable Chain
   * Security
     * Random
     * Hash
@@ -23,14 +24,14 @@
     * Asymmetric Encryption
     * Hybrid Encryption
   * Threading
-    * Timer
+    * Periodic Timer
     * Data Timer
 * Media
   * Sound Player
     * WAV, MP3
 * UI
   * Controls
-    * Pointer Panel
+    * Pointer Box
     * Bordered Circle
     * Toast
   * Converters
