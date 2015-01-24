@@ -4,7 +4,7 @@
   * Collections
     * Collection Manager
     * History
-  * Linq
+  * LINQ
     * Enumerable Extension
   * Mathematics
     * Frequency
@@ -27,10 +27,11 @@
     * Data Timer
 * Media
   * Sound Player
-    * WAVE, MP3
+    * WAV, MP3
 * UI
   * Controls
-    * Circle Point
+    * Pointer Panel
+    * Bordered Circle
     * Toast
   * Converters
     * Scale
