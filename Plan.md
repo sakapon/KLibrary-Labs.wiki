@@ -1,6 +1,7 @@
 * Core
   * Common
     * Monad
+    * Maybe
   * Collections
     * Collection Manager
     * History
@@ -37,10 +38,15 @@
   * Converters
     * Scale
   * Behaviors, Triggers, Actions
+    * Shadow Behavior
+    * Tilt Behavior
     * Observable Trigger
     * Fade Action
-  * Window
+  * Utility
+    * Window Settings
     * Screen
+    * Coordinates Mapping
+    * Visual Tree
   * Input
     * Keyboard Injection
     * Mouse Injection
