@@ -5,6 +5,10 @@
   * Collections
     * Collection Manager
     * History
+  * Configuration
+    * Application Settings
+    * User Settings
+    * Isolated Storage
   * LINQ
     * Enumerable Extension
   * Mathematics
@@ -31,9 +35,15 @@
   * Sound Player
     * WAV, MP3
 * UI
+  * Utility
+    * Window Settings
+    * Screen
+    * Coordinates Mapping
+    * Visual Tree
   * Controls
     * Pointer Box
     * Bordered Circle
+    * Effectable TextBlock
     * Toast
   * Converters
     * Scale
@@ -42,11 +52,6 @@
     * Tilt Behavior
     * Observable Trigger
     * Fade Action
-  * Utility
-    * Window Settings
-    * Screen
-    * Coordinates Mapping
-    * Visual Tree
   * Input
     * Keyboard Injection
     * Mouse Injection
