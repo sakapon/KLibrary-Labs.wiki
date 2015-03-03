@@ -31,9 +31,6 @@
   * Threading
     * Periodic Timer
     * Data Timer
-* Media
-  * Sound Player
-    * WAV, MP3
 * UI
   * Utility
     * Window Settings
