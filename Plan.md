@@ -31,6 +31,3 @@
   * Threading
     * Periodic Timer
     * Data Timer
-* WinRT
-  * Input
-    * Ink
