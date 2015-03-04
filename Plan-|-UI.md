@@ -1,6 +1,7 @@
 * UI
   * Utility
     * Window Settings
+    * Inactive Window
     * Screen
     * Coordinates Mapping
     * Visual Tree
