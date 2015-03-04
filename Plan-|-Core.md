@@ -2,6 +2,7 @@
   * Common
     * Monad
     * Maybe
+    * Sure
   * Collections
     * Collection Manager
     * History
