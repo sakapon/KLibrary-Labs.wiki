@@ -11,11 +11,17 @@
     * Toast
   * Converters
     * Scale
-  * Behaviors, Triggers, Actions
-    * Shadow Behavior
-    * Tilt Behavior
-    * Observable Trigger
-    * Fade Action
+    * Boolean Inverse
+    * String Format
+    * Func
+  * Behaviors
+    * Shadow
+    * Drag
+    * Tilt
+  * Triggers
+    * Observable
+  * Actions
+    * Fade
   * Input
     * Keyboard Injection
     * Mouse Injection
