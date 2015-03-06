@@ -4,6 +4,7 @@
     * Inactive Window
     * Screen
     * Coordinates Mapping
+    * Transform
     * Visual Tree
   * Controls
     * Pointer Box
@@ -11,17 +12,25 @@
     * Effectable TextBlock
     * Toast
   * Converters
+    * Func
     * Scale
     * Boolean Inverse
     * String Format
-    * Func
+  * Animations
   * Behaviors
     * Shadow
-    * Drag
     * Tilt
+    * Translate (Draggable)
+    * Drag and Drop Replica
+    * Fluid Data Changing
+    * TextBlock Blink
+    * TextBlock Fade
+    * TextBlock Slide
   * Triggers
     * Observable
+    * Click
   * Actions
+    * Blink
     * Fade
   * Input
     * Keyboard Injection
