@@ -17,5 +17,6 @@
 * Settable Property
   * 従来のプロパティの概念
   * 値をキャッシュし、変更された場合のみ通知する
+    * フィルター付きの ICallableEvent
   * Define ISettableProperty.
     * Extends IObservable, IObserver(, INotifyPropertyChanged).
