@@ -20,3 +20,6 @@
     * フィルター付きの ICallableEvent
   * Define ISettableProperty.
     * Extends IObservable, IObserver(, INotifyPropertyChanged).
+
+### Options
+* 「値をキャッシュし、変更されていない場合も通知する」があってもよさそう
