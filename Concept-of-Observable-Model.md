@@ -6,7 +6,7 @@
 * Callable Event
   * 従来のイベントおよびメソッド呼び出しの概念
   * 値をキャッシュしない
-  * Define ???.
+  * Define ICallableEvent.
     * Extends IObservable, IObserver.
 * Get-only Property
   * 従来の読み取り専用プロパティの概念
@@ -17,5 +17,5 @@
 * Settable Property
   * 従来のプロパティの概念
   * 値をキャッシュし、変更された場合のみ通知する
-  * Define ???.
+  * Define ISettableProperty.
     * Extends IObservable, IObserver(, INotifyPropertyChanged).
