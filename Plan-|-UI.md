@@ -18,6 +18,7 @@
     * String Format
   * Animations
   * Behaviors
+    * Observable Value
     * Shadow
     * Tilt
     * Translate (Draggable)
@@ -26,11 +27,13 @@
     * TextBlock Blink
     * TextBlock Fade
     * TextBlock Slide
+    * Filter and Map (like Condition)
   * Triggers
     * Observable
     * Click
   * Actions
     * Invoke Method
+      * Parameters
     * Call Observer
     * Blink
     * Fade
