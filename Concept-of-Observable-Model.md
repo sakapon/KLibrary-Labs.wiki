@@ -1,2 +1,5 @@
-## Main elements
-* aaa
+### Main Elements
+* Event (read-only)
+* Event (raisable)
+* Property (read-only)
+* Property (settable)
