@@ -30,8 +30,12 @@
     * Observable
     * Click
   * Actions
+    * Invoke Method
+    * Call Observer
     * Blink
     * Fade
+  * Markup
+    * Observable Binding
   * Input
     * Keyboard Injection
     * Mouse Injection
