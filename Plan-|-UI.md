@@ -11,6 +11,9 @@
     * Bordered Circle
     * Effectable TextBlock
     * Toast
+    * Event Extension
+      * Click
+      * Down and Up
   * Converters
     * Func
     * Scale
@@ -19,6 +22,7 @@
   * Animations
   * Behaviors
     * Observable Value
+    * Data Store
     * Shadow
     * Tilt
     * Translate (Draggable)
