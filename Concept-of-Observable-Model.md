@@ -25,7 +25,7 @@
     * つねに通知する
     * 変更された場合のみ通知する
   * Define ISettableProperty.
-    * Extends IObservable, IObserver(, INotifyPropertyChanged).
+    * Extends IObservable, IObserver(, INotifyPropertyChanged, INotifyDataErrorInfo).
 
 ### Discussions
 * イベントがキャッシュを保持していてもよいのではないか
