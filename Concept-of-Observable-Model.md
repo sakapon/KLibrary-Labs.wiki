@@ -1,25 +1,31 @@
 ### Main Elements
 * Callback-only Event
   * 従来のイベントの概念
-  * 値をキャッシュしない
+    * 値をキャッシュしない
   * Define IObservable.
 * Callable Event
   * 従来のイベントおよびメソッド呼び出しの概念
-  * 値をキャッシュしない
+    * 値をキャッシュしない
   * Define ICallableEvent.
     * Extends IObservable, IObserver.
 * Get-only Property
   * 従来の読み取り専用プロパティの概念
-  * 値をキャッシュし、変更された場合のみ通知する
-    * フィルター付きの IObservable
+    * 値をキャッシュする IObservable
+  * 通知オプション
+    * つねに通知する
+    * 変更された場合のみ通知する
   * Define IObservableProperty.
     * Extends IObservable(, INotifyPropertyChanged).
 * Settable Property
   * 従来のプロパティの概念
-  * 値をキャッシュし、変更された場合のみ通知する
-    * フィルター付きの ICallableEvent
+    * 値をキャッシュする ICallableEvent
+  * 通知オプション
+    * つねに通知する
+    * 変更された場合のみ通知する
   * Define ISettableProperty.
     * Extends IObservable, IObserver(, INotifyPropertyChanged).
 
-### Options
+### Discussions
 * 「値をキャッシュし、変更されていない場合も通知する」があってもよさそう
+  * イベントがキャッシュを保持していてもよいのではないか
+* プロパティで「つねに通知する」とすれば、イベントと同等になる
