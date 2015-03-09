@@ -6,14 +6,16 @@
     * Coordinates Mapping
     * Transform
     * Visual Tree
+    * Color Scale
   * Controls
     * Pointer Box
     * Bordered Circle
     * Effectable TextBlock
     * Toast
+    * Hidden Element
+      * Fluid Data Changing
     * Event Extension
-      * Click
-      * Down and Up
+      * Push-down and Push-up (Click)
   * Converters
     * Func
     * Scale
