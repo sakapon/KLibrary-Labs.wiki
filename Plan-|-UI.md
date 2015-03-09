@@ -12,7 +12,7 @@
     * Bordered Circle
     * Effectable TextBlock
     * Toast
-    * Hidden Element
+    * Hidden Field
       * Fluid Data Changing
     * Event Extension
       * Push-down and Push-up (Click)
