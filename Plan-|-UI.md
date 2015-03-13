@@ -10,6 +10,8 @@
   * Controls
     * Pointer Box
     * Bordered Circle
+    * Tile Button
+    * Image Tile Button
     * Effectable TextBlock
     * Toast
     * Hidden Field
