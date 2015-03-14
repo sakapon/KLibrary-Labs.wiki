@@ -15,10 +15,12 @@
     * Effectable TextBlock
     * Toast
     * Hidden Field
-      * Fluid Data Changing
+      * Fluid Value
+      * Throttle Value
     * Event Extension
       * Push-down and Push-up (Click)
   * Converters
+    * Converter Group
     * Func
     * Scale
     * Boolean Inverse
