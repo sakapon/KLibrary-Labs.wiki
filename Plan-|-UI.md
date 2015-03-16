@@ -17,6 +17,8 @@
     * Hidden Field
       * Fluid Value
       * Throttle Value
+    * Curve Arrow
+    * Bezier Curve Arrow
     * Event Extension
       * Push-down and Push-up (Click)
   * Converters
