@@ -1,7 +1,12 @@
 ### Create New Property
 * CreateSettable
+  * ISettableProperty
 * CreateGetOnly
+  * IGetOnlyProperty
+  * Get the default value from the previous sequence.
 * CreateGetOnlyWithDefault
+  * IGetOnlyProperty
+  * Specify the default value.
 
 ### Create Following Property
 * ToGetOnly
