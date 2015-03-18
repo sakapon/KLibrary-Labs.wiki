@@ -10,5 +10,9 @@
   * IGetOnlyProperty -> IGetOnlyProperty
 
 ### Create Mask
+* ToObservableMask
+* ToGetOnlyMask
 
 ### Connect Properties
+* Do
+* Subscribe
