@@ -9,11 +9,11 @@
 ### ReadLines
 #### To Array
 * (hasHeader) -> (array)
-* () -> (array, columnNames)
+* with header, () -> (array, columnNames)
 
 #### To Dictionary
-* () -> (dictionary)
-* (columnNames) -> (dictionary)
+* with header, () -> (dictionary)
+* (hasHeader, columnNames) -> (dictionary)
 
 ### WriteLines
 #### From Array
