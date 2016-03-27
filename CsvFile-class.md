@@ -1,5 +1,11 @@
-# Read
-a
+## Parameters
+* Read or Write
+* Stream or Path
+* Encoding
 
-# Write
+## Use Cases
+### ReadLines
+* (hasHeader) => (array)
+
+### WriteLines
 a
