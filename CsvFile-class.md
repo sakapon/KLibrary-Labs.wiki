@@ -17,6 +17,9 @@
 
 ### WriteLines
 #### From Array
-a
+* (array) -> () without header
+* (array, columnNames) -> () with header
+
 #### From Dictionary
-a
+* (dictionary, hasHeader) -> ()
+* (dictionary, columnNames) -> () with header
