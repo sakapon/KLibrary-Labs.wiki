@@ -23,3 +23,6 @@
 #### From Dictionary
 * (dictionary, hasHeader) -> ()
 * (dictionary, columnNames) -> () with header
+
+## Discussion
+Dictionary は、レコードが 0 件の場合は列名がわからない。したがって、列名は Dictionary と分けて保持する。
