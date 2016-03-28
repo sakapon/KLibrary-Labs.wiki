@@ -22,6 +22,7 @@
 
 #### From Dictionary
 * (dictionary, hasHeader) -> ()
+  * In actual, without header.
 * (dictionary, columnNames) -> () with header
 
 ## Discussion
