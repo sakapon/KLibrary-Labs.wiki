@@ -26,4 +26,4 @@
 * (dictionary, columnNames) -> () with header
 
 ## Discussion
-Dictionary は、レコードが 0 件の場合は列名がわからない。したがって、列名は Dictionary と分けて保持する。
+Dictionary を使ったとしても、レコードが 0 件の場合は列名がわからない。したがって、列名が必要であれば Dictionary と分けて保持する。
